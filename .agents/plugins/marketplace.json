@@ -1,0 +1,176 @@
+{
+  "name": "indonesia-corporate-skills",
+  "interface": {
+    "displayName": "Indonesia Corporate Skills"
+  },
+  "plugins": [
+    {
+      "name": "indonesia-meta",
+      "source": {
+        "source": "local",
+        "path": "./plugins/indonesia-meta"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
+    },
+    {
+      "name": "indonesia-executive-leadership",
+      "source": {
+        "source": "local",
+        "path": "./plugins/indonesia-executive-leadership"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Business"
+    },
+    {
+      "name": "indonesia-finance-accounting",
+      "source": {
+        "source": "local",
+        "path": "./plugins/indonesia-finance-accounting"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Finance"
+    },
+    {
+      "name": "indonesia-human-resources",
+      "source": {
+        "source": "local",
+        "path": "./plugins/indonesia-human-resources"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Business"
+    },
+    {
+      "name": "indonesia-marketing",
+      "source": {
+        "source": "local",
+        "path": "./plugins/indonesia-marketing"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Marketing"
+    },
+    {
+      "name": "indonesia-sales",
+      "source": {
+        "source": "local",
+        "path": "./plugins/indonesia-sales"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Sales"
+    },
+    {
+      "name": "indonesia-legal-compliance",
+      "source": {
+        "source": "local",
+        "path": "./plugins/indonesia-legal-compliance"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Business"
+    },
+    {
+      "name": "indonesia-operations",
+      "source": {
+        "source": "local",
+        "path": "./plugins/indonesia-operations"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "indonesia-it-engineering",
+      "source": {
+        "source": "local",
+        "path": "./plugins/indonesia-it-engineering"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
+    },
+    {
+      "name": "indonesia-product-management",
+      "source": {
+        "source": "local",
+        "path": "./plugins/indonesia-product-management"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "indonesia-data-analytics",
+      "source": {
+        "source": "local",
+        "path": "./plugins/indonesia-data-analytics"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Data & Analytics"
+    },
+    {
+      "name": "indonesia-customer-success",
+      "source": {
+        "source": "local",
+        "path": "./plugins/indonesia-customer-success"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Business"
+    },
+    {
+      "name": "indonesia-procurement-supply-chain",
+      "source": {
+        "source": "local",
+        "path": "./plugins/indonesia-procurement-supply-chain"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Business"
+    },
+    {
+      "name": "indonesia-document-processing",
+      "source": {
+        "source": "local",
+        "path": "./plugins/indonesia-document-processing"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

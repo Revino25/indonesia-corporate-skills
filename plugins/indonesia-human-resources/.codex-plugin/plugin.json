@@ -1,0 +1,23 @@
+{
+  "name": "indonesia-human-resources",
+  "version": "1.0.0",
+  "description": "Indonesia-first recruiting, onboarding, performance, compensation, and people skills.",
+  "author": {
+    "name": "Revino25",
+    "url": "https://github.com/Revino25"
+  },
+  "homepage": "https://github.com/Revino25/indonesia-corporate-skills",
+  "repository": "https://github.com/Revino25/indonesia-corporate-skills",
+  "license": "MIT",
+  "keywords": ["codex", "indonesia", "human-resources", "people"],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Indonesia Human Resources",
+    "shortDescription": "Practical HR workflows for Indonesian teams.",
+    "longDescription": "Create recruiting, onboarding, performance, compensation, engagement, and policy deliverables for Indonesian workplaces.",
+    "developerName": "Revino25",
+    "category": "Business",
+    "capabilities": ["Guidance", "Analysis", "Writing"],
+    "defaultPrompt": "Create this HR deliverable for an Indonesian workplace."
+  }
+}

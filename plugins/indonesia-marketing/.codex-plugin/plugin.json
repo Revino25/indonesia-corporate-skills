@@ -1,0 +1,23 @@
+{
+  "name": "indonesia-marketing",
+  "version": "1.0.0",
+  "description": "Indonesia-first brand, campaign, research, content, SEO, and channel skills.",
+  "author": {
+    "name": "Revino25",
+    "url": "https://github.com/Revino25"
+  },
+  "homepage": "https://github.com/Revino25/indonesia-corporate-skills",
+  "repository": "https://github.com/Revino25/indonesia-corporate-skills",
+  "license": "MIT",
+  "keywords": ["codex", "indonesia", "marketing", "brand", "content"],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Indonesia Marketing",
+    "shortDescription": "Marketing workflows for Indonesian audiences.",
+    "longDescription": "Plan campaigns, research markets, apply brands, and create channel-ready content for Indonesian audiences and business contexts.",
+    "developerName": "Revino25",
+    "category": "Marketing",
+    "capabilities": ["Guidance", "Research", "Content"],
+    "defaultPrompt": "Build an Indonesia-first marketing plan for this objective."
+  }
+}

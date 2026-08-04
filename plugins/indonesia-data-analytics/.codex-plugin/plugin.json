@@ -1,0 +1,23 @@
+{
+  "name": "indonesia-data-analytics",
+  "version": "1.0.0",
+  "description": "Indonesia-first data exploration, validation, SQL, statistics, and visualization skills.",
+  "author": {
+    "name": "Revino25",
+    "url": "https://github.com/Revino25"
+  },
+  "homepage": "https://github.com/Revino25/indonesia-corporate-skills",
+  "repository": "https://github.com/Revino25/indonesia-corporate-skills",
+  "license": "MIT",
+  "keywords": ["codex", "indonesia", "data", "analytics", "sql"],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Indonesia Data Analytics",
+    "shortDescription": "Data analysis workflows with Indonesian context.",
+    "longDescription": "Explore, validate, query, analyze, and visualize data while applying Indonesian conventions and verified public-data context.",
+    "developerName": "Revino25",
+    "category": "Data & Analytics",
+    "capabilities": ["Guidance", "Data Analysis", "Visualization"],
+    "defaultPrompt": "Analyze this dataset using Indonesian context where relevant."
+  }
+}

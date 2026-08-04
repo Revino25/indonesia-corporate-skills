@@ -1,0 +1,23 @@
+{
+  "name": "indonesia-procurement-supply-chain",
+  "version": "1.0.0",
+  "description": "Indonesia-first sourcing, RFP, vendor, negotiation, inventory, and supply-chain skills.",
+  "author": {
+    "name": "Revino25",
+    "url": "https://github.com/Revino25"
+  },
+  "homepage": "https://github.com/Revino25/indonesia-corporate-skills",
+  "repository": "https://github.com/Revino25/indonesia-corporate-skills",
+  "license": "MIT",
+  "keywords": ["codex", "indonesia", "procurement", "supply-chain", "vendors"],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Indonesia Procurement Supply Chain",
+    "shortDescription": "Procurement workflows for Indonesian operations.",
+    "longDescription": "Plan sourcing, write RFPs, assess vendors, negotiate contracts, and manage inventory and supply risk in Indonesian operations.",
+    "developerName": "Revino25",
+    "category": "Business",
+    "capabilities": ["Guidance", "Analysis", "Planning"],
+    "defaultPrompt": "Create an Indonesia-first procurement plan for this requirement."
+  }
+}

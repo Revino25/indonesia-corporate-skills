@@ -1,0 +1,23 @@
+{
+  "name": "indonesia-meta",
+  "version": "1.0.0",
+  "description": "Create, validate, and maintain Codex skills with Indonesia-first defaults.",
+  "author": {
+    "name": "Revino25",
+    "url": "https://github.com/Revino25"
+  },
+  "homepage": "https://github.com/Revino25/indonesia-corporate-skills",
+  "repository": "https://github.com/Revino25/indonesia-corporate-skills",
+  "license": "MIT",
+  "keywords": ["codex", "skills", "indonesia", "authoring"],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Indonesia Meta",
+    "shortDescription": "Build and validate localized Codex skills.",
+    "longDescription": "Author and improve reusable Codex skills with validation, progressive disclosure, and Indonesia-first operating defaults.",
+    "developerName": "Revino25",
+    "category": "Developer Tools",
+    "capabilities": ["Guidance", "Skill Authoring"],
+    "defaultPrompt": "Create a validated Indonesia-first Codex skill for this workflow."
+  }
+}

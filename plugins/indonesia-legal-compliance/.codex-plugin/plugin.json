@@ -1,0 +1,23 @@
+{
+  "name": "indonesia-legal-compliance",
+  "version": "1.0.0",
+  "description": "Indonesia-first contract, legal-risk, regulatory, and compliance workflow skills.",
+  "author": {
+    "name": "Revino25",
+    "url": "https://github.com/Revino25"
+  },
+  "homepage": "https://github.com/Revino25/indonesia-corporate-skills",
+  "repository": "https://github.com/Revino25/indonesia-corporate-skills",
+  "license": "MIT",
+  "keywords": ["codex", "indonesia", "legal", "compliance", "contracts"],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Indonesia Legal Compliance",
+    "shortDescription": "Legal and compliance workflows for Indonesia.",
+    "longDescription": "Review contracts, triage legal risk, track compliance, and prepare legal materials with explicit Indonesian jurisdiction checks.",
+    "developerName": "Revino25",
+    "category": "Business",
+    "capabilities": ["Guidance", "Risk Analysis", "Writing"],
+    "defaultPrompt": "Assess this issue under current Indonesian legal context."
+  }
+}
