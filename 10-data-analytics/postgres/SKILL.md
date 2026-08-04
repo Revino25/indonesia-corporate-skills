@@ -35,7 +35,7 @@ Execute safe, read-only queries against configured PostgreSQL databases.
 
 ## Setup
 
-Create `connections.json` in the skill directory or `~/.config/claude/postgres-connections.json`.
+Create `connections.json` in the skill directory or `~/.codex/postgres-connections.json`.
 
 **Security**: Set file permissions to `600` since it contains credentials:
 ```bash

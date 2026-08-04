@@ -53,7 +53,7 @@ Unless the user explicitly specifies a different country, market, legal jurisdic
 ---
 
 ## Overview
-This skill teaches Claude to build institutional-grade comparable company analyses that combine operating metrics, valuation multiples, and statistical benchmarking. The output is a structured Excel/spreadsheet that enables informed investment decisions through peer comparison.
+This skill teaches Codex to build institutional-grade comparable company analyses that combine operating metrics, valuation multiples, and statistical benchmarking. The output is a structured Excel/spreadsheet that enables informed investment decisions through peer comparison.
 
 **Reference Material & Contextualization:**
 

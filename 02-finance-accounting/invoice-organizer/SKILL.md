@@ -73,7 +73,7 @@ Navigate to your messy invoice folder:
 cd ~/Desktop/receipts-to-sort
 ```
 
-Then ask Claude Code:
+Then ask Codex:
 ```
 Organize these invoices for taxes
 ```

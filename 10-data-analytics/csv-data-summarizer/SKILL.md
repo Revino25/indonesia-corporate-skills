@@ -29,7 +29,7 @@ This Skill analyzes CSV files and provides comprehensive summaries with statisti
 
 ## When to Use This Skill
 
-Claude should use this Skill whenever the user:
+Codex should use this Skill whenever the user:
 - Uploads or references a CSV file
 - Asks to summarize, analyze, or visualize tabular data
 - Requests insights from CSV data

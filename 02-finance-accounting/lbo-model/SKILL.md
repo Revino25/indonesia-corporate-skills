@@ -36,7 +36,7 @@ Before starting any LBO model:
 
 ---
 
-## CRITICAL INSTRUCTIONS FOR CLAUDE - READ FIRST
+## CRITICAL INSTRUCTIONS FOR CODEX - READ FIRST
 
 ### Core Principles
 * **Every calculation must be an Excel formula** - NEVER compute values in Python and hardcode results into cells. The model must be dynamic and update when inputs change.

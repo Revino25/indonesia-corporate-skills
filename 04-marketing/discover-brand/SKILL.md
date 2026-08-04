@@ -42,7 +42,7 @@ Before starting, briefly explain what's about to happen so the user knows what t
 1. **Search** — I'll search your connected platforms (Notion, Google Drive, Slack, etc.) for brand-related materials: style guides, pitch decks, templates, transcripts, and more.
 2. **Analyze** — I'll categorize and rank what I find, pull the best sources, and produce a discovery report with what I found, any conflicts, and open questions.
 3. **Generate guidelines** — Once you've reviewed the report, I can generate a structured brand voice guideline document from the results.
-4. **Save** — Guidelines are saved to `.claude/brand-voice-guidelines.md` in your working folder once you approve them. Nothing is written until that step.
+4. **Save** — Guidelines are saved to `.codex/brand-voice-guidelines.md` in your working folder once you approve them. Nothing is written until that step.
 
 The search usually takes a few minutes depending on how many platforms are connected. Ready to get started?"
 
@@ -50,7 +50,7 @@ Wait for the user to confirm before proceeding. If they have questions about the
 
 ### 1. Check Settings
 
-Read `.claude/brand-voice.local.md` if it exists. Extract:
+Read `.codex/brand-voice.local.md` if it exists. Extract:
 - Company name
 - Which platforms are enabled (notion, confluence, google-drive, box, microsoft-365, figma, gong, granola, slack)
 - Search depth preference (standard or deep)

@@ -11,7 +11,7 @@
   <img src="https://img.shields.io/badge/Skills-166-blue?style=flat-square" alt="166 Skills"/>
   <img src="https://img.shields.io/badge/Roles-14-green?style=flat-square" alt="14 Categories"/>
   <img src="https://img.shields.io/badge/Default%20Context-Indonesia-red?style=flat-square" alt="Indonesia default context"/>
-  <img src="https://img.shields.io/badge/Claude-Code%20%7C%20Cowork%20%7C%20API-purple?style=flat-square" alt="Claude Platforms"/>
+  <img src="https://img.shields.io/badge/Codex-Skills-purple?style=flat-square" alt="Codex Skills"/>
   <a href="https://makeapullrequest.com">
     <img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square" alt="PRs Welcome" />
   </a>
@@ -30,7 +30,7 @@
 
 ## Contents
 
-- [What Are Claude Skills?](#what-are-claude-skills)
+- [What Are Codex Skills?](#what-are-codex-skills)
 - [Quick Start](#quick-start)
 - [Skills by Role](#skills-by-role)
   - [Meta Tools](#00--meta-tools)
@@ -53,11 +53,11 @@
 - [Resources](#resources)
 - [License](#license)
 
-## What Are Claude Skills?
+## What Are Codex Skills?
 
-Claude Skills are reusable instruction sets (`.md` files) that teach Claude how to perform specific tasks in a repeatable, standardized manner. Think of them as **expert playbooks** — each skill encodes domain knowledge, best-practice workflows, templates, and edge-case handling so that Claude can deliver consistent, high-quality output across any platform.
+Codex Skills are reusable instruction sets (`.md` files) that teach Codex how to perform specific tasks in a repeatable, standardized manner. Think of them as **expert playbooks** — each skill encodes domain knowledge, best-practice workflows, templates, and edge-case handling so that Codex can deliver consistent, high-quality output across any platform.
 
-Skills work everywhere Claude does: **Claude Code** (CLI), **Claude Cowork** (web), and the **Claude API**.
+Use these skills with Codex on the CLI or desktop app, and with other tools that support the open `SKILL.md` format.
 
 ## Indonesia-First Defaults
 
@@ -65,27 +65,27 @@ Unless a user explicitly names another country, jurisdiction, currency, language
 
 Country-specific references inherited from upstream are examples rather than defaults. Finance, HR, legal/compliance, marketing, sales, data, and procurement skills include additional Indonesia-specific safeguards. Verify time-sensitive regulatory, tax, labor, privacy, and sector requirements against authoritative Indonesian sources before relying on them.
 
-This repository is a localized derivative of [w95/awesome-claude-corporate-skills](https://github.com/w95/awesome-claude-corporate-skills). It retains the upstream MIT license and attribution.
+This repository is a localized derivative of [w95's upstream corporate-skills collection](https://github.com/w95). It retains the upstream MIT license and attribution.
 
 ## Quick Start
 
-### Claude Code (CLI)
+### Codex (CLI)
 
 ```bash
 # Clone the full collection
 git clone https://github.com/Revino25/indonesia-corporate-skills.git
 
 # Copy a whole role to your project
-cp -r indonesia-corporate-skills/02-finance-accounting/.  ~/.claude/skills/
+cp -r indonesia-corporate-skills/02-finance-accounting/.  ~/.codex/skills/
 
 # Or cherry-pick individual skills
-cp -r indonesia-corporate-skills/02-finance-accounting/dcf-model ~/.claude/skills/
+cp -r indonesia-corporate-skills/02-finance-accounting/dcf-model ~/.codex/skills/
 
-# Start Claude Code — skills load automatically
-claude
+# Start Codex — skills load automatically
+codex
 ```
 
-### Claude Cowork (Web)
+### Codex Desktop
 
 Select this repo folder as your workspace — all skills in scope become automatically available.
 
@@ -101,7 +101,7 @@ Open any `SKILL.md` and use the instructions directly as a system prompt or refe
 
 | Skill | Description |
 |-------|-------------|
-| [skill-creator](00-meta/skill-creator/) | Guidance for creating effective Claude Skills with specialized knowledge, workflows, and tool integrations |
+| [skill-creator](00-meta/skill-creator/) | Guidance for creating effective Codex Skills with specialized knowledge, workflows, and tool integrations |
 
 ### 01 — Executive Leadership
 
@@ -355,7 +355,7 @@ Open any `SKILL.md` and use the instructions directly as a system prompt or refe
 
 ### 13 — Document Processing
 
-> *Create, edit, and analyze Word docs, PDFs, slides, and spreadsheets directly in Claude.*
+> *Create, edit, and analyze Word docs, PDFs, slides, and spreadsheets directly in Codex.*
 
 | Skill | Source | Description |
 |-------|--------|-------------|
@@ -367,7 +367,7 @@ Open any `SKILL.md` and use the instructions directly as a system prompt or refe
 ## Folder Structure
 
 ```
-awesome-claude-corporate-skills/
+awesome-codex-corporate-skills/
 ├── 00-meta/                          # Meta tools (skill creation)
 ├── 01-executive-leadership/          # 12 skills
 │   ├── strategic-planning/SKILL.md
@@ -440,7 +440,7 @@ description: "When and why to use this skill. Be specific about triggers."
 What this skill does and when to use it.
 
 ## Workflow
-Step-by-step instructions for Claude to follow.
+Step-by-step instructions for Codex to follow.
 
 ## Templates
 Ready-to-use output templates.
@@ -461,9 +461,9 @@ Domain-specific guidance and edge cases.
 
 ### Official Documentation
 
-- [Claude Skills Overview](https://www.anthropic.com/news/skills) — What skills are and how they work
-- [Creating Custom Skills](https://support.claude.com/en/articles/12512198-creating-custom-skills) — Skill development guide
-- [Claude Code Docs](https://docs.anthropic.com/en/docs/agents-and-tools/claude-code/overview) — CLI reference
+- [Codex Skills Overview](https://openai.com/codex/) — What skills are and how they work
+- [Creating Custom Skills](https://openai.com/codex/) — Skill development guide
+- [Codex Docs](https://openai.com/codex/) — CLI reference
 - [Anthropic Skills Repo](https://github.com/anthropics/skills) — Official example skills
 
 ## License
@@ -475,7 +475,7 @@ Individual skills sourced from external repositories may carry their own license
 ---
 
 <p align="center">
-  <sub>Built with Claude &mdash; Curated for the corporate world</sub>
+  <sub>Built with Codex &mdash; Curated for the corporate world</sub>
   <br />
   <sub>If this collection helps your team, consider giving it a <strong>star</strong> — it helps others find it too.</sub>
 </p>

@@ -1,4 +1,4 @@
-# Corporate Skills Collection for Claude
+# Corporate Skills Collection for Codex
 
 > **166 skills** organized across **14 categories**
 > Sources: Anthropic Official, Knowledge Work Plugins, Financial Services Plugins, Community Skills, Custom-Built
@@ -9,7 +9,7 @@
 
 Each subfolder represents a corporate role. Inside each role folder, you'll find individual skill folders containing a `SKILL.md` file. To use a skill:
 
-1. **In Claude Code:** Copy the skill folder to `~/.claude/skills/` or your project's `.claude/skills/` directory
+1. **In Codex:** Copy the skill folder to `~/.codex/skills/` or your project's `.codex/skills/` directory
 2. **In Cowork:** Skills in the selected folder are automatically available
 3. **Manual use:** Open any SKILL.md and follow the instructions directly
 
@@ -20,7 +20,7 @@ Each subfolder represents a corporate role. Inside each role folder, you'll find
 ### 00 - Meta Tools (1 skill)
 | Skill | Source | Description |
 |-------|--------|-------------|
-| skill-creator | Community | Guidance for creating effective Claude Skills |
+| skill-creator | Community | Guidance for creating effective Codex Skills |
 
 ### 01 - Executive Leadership (12 skills)
 | Skill | Source | Description |

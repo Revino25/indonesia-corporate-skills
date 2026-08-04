@@ -27,7 +27,7 @@ Start with these queries. Follow up if results are incomplete.
 → Key Relationships, Recent News
 → **Immediately write** to `/tmp/tear-sheet/relationships.txt`
 
-Three queries is usually sufficient. For well-known companies, these return rich results. For smaller or private companies, Queries 2 and 3 may be sparse — that's fine. The qualitative sections still deliver value because Claude synthesizes whatever is available into useful framing.
+Three queries is usually sufficient. For well-known companies, these return rich results. For smaller or private companies, Queries 2 and 3 may be sparse — that's fine. The qualitative sections still deliver value because Codex synthesizes whatever is available into useful framing.
 
 ## Sections
 
@@ -131,7 +131,7 @@ If the user described what product/service they're selling, tailor these to conn
 
 **Validation test:** Before finalizing each conversation starter, verify it contains at least one specific number, date, product name, or initiative name drawn from the tear sheet. A question that could apply to any company in the sector is not a good conversation starter. "How are you thinking about AI?" is generic. "Your CEO mentioned $1B in AI investment since 2018 and 20% adoption of the iLEVEL auto-ingestion feature — how is that changing your analysts' workflows?" is specific and demonstrates preparation.
 
-This section is Claude's synthesis, not raw data from the tools. Label it clearly.
+This section is Codex's synthesis, not raw data from the tools. Label it clearly.
 
 ## Formatting Notes
 - **This should be the warmest, most readable tear sheet.** Rigorous content, but the formatting should feel like a briefing memo, not a data terminal.
