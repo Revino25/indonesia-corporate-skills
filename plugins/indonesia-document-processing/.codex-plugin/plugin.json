@@ -1,0 +1,23 @@
+{
+  "name": "indonesia-document-processing",
+  "version": "1.0.0",
+  "description": "Codex workflows for Word, PDF, PowerPoint, and Excel document processing.",
+  "author": {
+    "name": "Revino25",
+    "url": "https://github.com/Revino25"
+  },
+  "homepage": "https://github.com/Revino25/indonesia-corporate-skills",
+  "repository": "https://github.com/Revino25/indonesia-corporate-skills",
+  "license": "MIT",
+  "keywords": ["codex", "documents", "pdf", "presentations", "spreadsheets"],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Indonesia Document Processing",
+    "shortDescription": "Create and edit business documents in Codex.",
+    "longDescription": "Create, inspect, edit, and validate Word, PDF, PowerPoint, and Excel files with Indonesia-first content defaults.",
+    "developerName": "Revino25",
+    "category": "Productivity",
+    "capabilities": ["Documents", "Presentations", "Spreadsheets"],
+    "defaultPrompt": "Create or improve this business document using the appropriate skill."
+  }
+}

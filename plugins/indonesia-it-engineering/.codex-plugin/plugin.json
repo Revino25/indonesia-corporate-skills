@@ -1,0 +1,23 @@
+{
+  "name": "indonesia-it-engineering",
+  "version": "1.0.0",
+  "description": "Codex-native software engineering, architecture, testing, incident, and MCP skills.",
+  "author": {
+    "name": "Revino25",
+    "url": "https://github.com/Revino25"
+  },
+  "homepage": "https://github.com/Revino25/indonesia-corporate-skills",
+  "repository": "https://github.com/Revino25/indonesia-corporate-skills",
+  "license": "MIT",
+  "keywords": ["codex", "indonesia", "engineering", "architecture", "mcp"],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Indonesia It Engineering",
+    "shortDescription": "Codex-native engineering and MCP workflows.",
+    "longDescription": "Design, implement, review, test, document, and operate software systems using Codex-native workflows and MCP guidance.",
+    "developerName": "Revino25",
+    "category": "Developer Tools",
+    "capabilities": ["Guidance", "Coding", "Review"],
+    "defaultPrompt": "Apply the relevant engineering skill to this repository task."
+  }
+}

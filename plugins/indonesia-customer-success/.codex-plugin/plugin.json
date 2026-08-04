@@ -1,0 +1,23 @@
+{
+  "name": "indonesia-customer-success",
+  "version": "1.0.0",
+  "description": "Indonesia-first onboarding, support, escalation, retention, QBR, and knowledge skills.",
+  "author": {
+    "name": "Revino25",
+    "url": "https://github.com/Revino25"
+  },
+  "homepage": "https://github.com/Revino25/indonesia-corporate-skills",
+  "repository": "https://github.com/Revino25/indonesia-corporate-skills",
+  "license": "MIT",
+  "keywords": ["codex", "indonesia", "customer-success", "support", "retention"],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Indonesia Customer Success",
+    "shortDescription": "Customer success workflows for Indonesia.",
+    "longDescription": "Onboard customers, triage support, manage escalations, reduce churn, prepare QBRs, and maintain knowledge for Indonesian customers.",
+    "developerName": "Revino25",
+    "category": "Business",
+    "capabilities": ["Guidance", "Analysis", "Writing"],
+    "defaultPrompt": "Prepare an Indonesia-first customer success response for this situation."
+  }
+}

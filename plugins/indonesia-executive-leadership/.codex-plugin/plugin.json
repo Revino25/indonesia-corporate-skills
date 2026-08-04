@@ -1,0 +1,23 @@
+{
+  "name": "indonesia-executive-leadership",
+  "version": "1.0.0",
+  "description": "Indonesia-first executive strategy, governance, risk, and communication skills.",
+  "author": {
+    "name": "Revino25",
+    "url": "https://github.com/Revino25"
+  },
+  "homepage": "https://github.com/Revino25/indonesia-corporate-skills",
+  "repository": "https://github.com/Revino25/indonesia-corporate-skills",
+  "license": "MIT",
+  "keywords": ["codex", "indonesia", "leadership", "strategy"],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Indonesia Executive Leadership",
+    "shortDescription": "Executive strategy and governance for Indonesia.",
+    "longDescription": "Prepare strategies, board materials, risk assessments, M&A analysis, KPIs, and executive communications for Indonesian organizations.",
+    "developerName": "Revino25",
+    "category": "Business",
+    "capabilities": ["Guidance", "Analysis", "Writing"],
+    "defaultPrompt": "Prepare an Indonesia-first executive decision brief for this issue."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "name": "indonesia-product-management",
+  "version": "1.0.0",
+  "description": "Indonesia-first product discovery, planning, specification, research, and launch skills.",
+  "author": {
+    "name": "Revino25",
+    "url": "https://github.com/Revino25"
+  },
+  "homepage": "https://github.com/Revino25/indonesia-corporate-skills",
+  "repository": "https://github.com/Revino25/indonesia-corporate-skills",
+  "license": "MIT",
+  "keywords": ["codex", "indonesia", "product-management", "research", "roadmap"],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Indonesia Product Management",
+    "shortDescription": "Product workflows for Indonesian markets.",
+    "longDescription": "Discover, specify, prioritize, plan, research, and launch products for Indonesian users and market conditions.",
+    "developerName": "Revino25",
+    "category": "Productivity",
+    "capabilities": ["Guidance", "Research", "Planning"],
+    "defaultPrompt": "Turn this product opportunity into an Indonesia-first plan."
+  }
+}

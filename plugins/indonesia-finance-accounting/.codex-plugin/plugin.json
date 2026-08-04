@@ -1,0 +1,23 @@
+{
+  "name": "indonesia-finance-accounting",
+  "version": "1.0.0",
+  "description": "Indonesia-first corporate finance, accounting, investment, and transaction skills.",
+  "author": {
+    "name": "Revino25",
+    "url": "https://github.com/Revino25"
+  },
+  "homepage": "https://github.com/Revino25/indonesia-corporate-skills",
+  "repository": "https://github.com/Revino25/indonesia-corporate-skills",
+  "license": "MIT",
+  "keywords": ["codex", "indonesia", "finance", "accounting", "investment"],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Indonesia Finance Accounting",
+    "shortDescription": "Finance and investment workflows for Indonesia.",
+    "longDescription": "Build and review models, valuations, transaction materials, investment research, and client analysis with Indonesian financial context.",
+    "developerName": "Revino25",
+    "category": "Finance",
+    "capabilities": ["Guidance", "Financial Analysis", "Writing"],
+    "defaultPrompt": "Analyze this finance task using Indonesian assumptions and verified sources."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "name": "indonesia-operations",
+  "version": "1.0.0",
+  "description": "Indonesia-first process, project, incident, resource, vendor, and workplace-memory skills.",
+  "author": {
+    "name": "Revino25",
+    "url": "https://github.com/Revino25"
+  },
+  "homepage": "https://github.com/Revino25/indonesia-corporate-skills",
+  "repository": "https://github.com/Revino25/indonesia-corporate-skills",
+  "license": "MIT",
+  "keywords": ["codex", "indonesia", "operations", "process", "projects"],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Indonesia Operations",
+    "shortDescription": "Operational workflows for Indonesian teams.",
+    "longDescription": "Improve processes, manage projects and resources, prepare incident reviews, and organize operational context for Indonesian teams.",
+    "developerName": "Revino25",
+    "category": "Productivity",
+    "capabilities": ["Guidance", "Planning", "Analysis"],
+    "defaultPrompt": "Improve this operating workflow for an Indonesian organization."
+  }
+}

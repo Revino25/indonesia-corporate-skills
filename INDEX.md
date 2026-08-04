@@ -7,10 +7,10 @@
 
 ## How to Use These Skills
 
-Each subfolder represents a corporate role. Inside each role folder, you'll find individual skill folders containing a `SKILL.md` file. To use a skill:
+Each plugin under `plugins/` represents a corporate role. Its `skills/` directory contains individual skill folders with a `SKILL.md` file. To use a skill:
 
-1. **In Codex:** Copy the skill folder to `~/.codex/skills/` or your project's `.codex/skills/` directory
-2. **In Cowork:** Skills in the selected folder are automatically available
+1. **As a plugin:** Add this repository as a Codex marketplace and install the relevant role plugin
+2. **As an individual skill:** Copy the skill folder to `~/.agents/skills/` or the target project's `.agents/skills/` directory
 3. **Manual use:** Open any SKILL.md and follow the instructions directly
 
 ---
@@ -156,7 +156,7 @@ Each subfolder represents a corporate role. Inside each role folder, you'll find
 | incident-postmortem | Custom | Blameless postmortems |
 | process-optimization | Anthropic KWP | Process improvement |
 | resource-planning | Anthropic KWP | Resource allocation |
-| vendor-management | Anthropic KWP | Vendor relationships |
+| operations-vendor-management | Anthropic KWP | Operational vendor relationships |
 | memory-management | Anthropic KWP | Context management |
 | file-organizer | Community | File organization |
 | meeting-insights-analyzer | Community | Meeting analysis |

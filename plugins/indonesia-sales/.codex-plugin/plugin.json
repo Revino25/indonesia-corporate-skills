@@ -1,0 +1,23 @@
+{
+  "name": "indonesia-sales",
+  "version": "1.0.0",
+  "description": "Indonesia-first account research, prospecting, call preparation, and outreach skills.",
+  "author": {
+    "name": "Revino25",
+    "url": "https://github.com/Revino25"
+  },
+  "homepage": "https://github.com/Revino25/indonesia-corporate-skills",
+  "repository": "https://github.com/Revino25/indonesia-corporate-skills",
+  "license": "MIT",
+  "keywords": ["codex", "indonesia", "sales", "prospecting", "outreach"],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Indonesia Sales",
+    "shortDescription": "Sales research and outreach for Indonesia.",
+    "longDescription": "Research accounts, qualify prospects, prepare calls, and draft culturally appropriate outreach for Indonesian buyers.",
+    "developerName": "Revino25",
+    "category": "Sales",
+    "capabilities": ["Guidance", "Research", "Writing"],
+    "defaultPrompt": "Prepare an Indonesia-first sales plan for this account."
+  }
+}

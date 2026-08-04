@@ -17,7 +17,11 @@ node_modules/
 __pycache__/
 *.pyc
 .env
+.env.*
+!.env.example
+.codex-memory/
 
 # Temporary files
 *.tmp
 *.bak
+*evaluation-report.md
