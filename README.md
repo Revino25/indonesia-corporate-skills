@@ -8,7 +8,7 @@
   <a href="https://awesome.re">
     <img src="https://awesome.re/badge-flat2.svg" alt="Awesome" />
   </a>
-  <img src="https://img.shields.io/badge/Skills-166-blue?style=flat-square" alt="166 Skills"/>
+  <img src="https://img.shields.io/badge/Skills-167-blue?style=flat-square" alt="167 Skills"/>
   <img src="https://img.shields.io/badge/Roles-14-green?style=flat-square" alt="14 Categories"/>
   <img src="https://img.shields.io/badge/Default%20Context-Indonesia-red?style=flat-square" alt="Indonesia default context"/>
   <img src="https://img.shields.io/badge/Codex-Skills-purple?style=flat-square" alt="Codex Skills"/>
@@ -21,7 +21,7 @@
 </p>
 
 <p align="center">
-  166 production-ready skills across 14 categories &mdash; from executive strategy and investment banking to procurement and document processing.
+  167 production-ready skills across 14 categories &mdash; from executive strategy and investment banking to procurement and document processing.
   <br />
   Localized for Indonesia by default and compatible with tools supporting the open <code>SKILL.md</code> format.
 </p>
@@ -134,10 +134,10 @@ Skills contain reusable workflow guidance; plugins package related roles; MCP se
 
 ### 02 — Finance & Accounting
 
-> *The deepest section — 42 skills covering DCF, LBO, 3-statement models, equity research, PE, wealth management, and IB pitch decks.*
+> *The deepest section — 43 skills covering DCF, LBO, 3-statement models, bank reconciliation, equity research, PE, wealth management, and IB pitch decks.*
 
 <details>
-<summary><strong>View all 42 skills</strong></summary>
+<summary><strong>View all 43 skills</strong></summary>
 
 | Skill | Source | Description |
 |-------|--------|-------------|
@@ -146,6 +146,7 @@ Skills contain reusable workflow guidance; plugins package related roles; MCP se
 | [lbo-model](plugins/indonesia-finance-accounting/skills/lbo-model/) | Anthropic FSP | Leveraged buyout modeling |
 | [comps-analysis](plugins/indonesia-finance-accounting/skills/comps-analysis/) | Anthropic FSP | Comparable company analysis |
 | [check-model](plugins/indonesia-finance-accounting/skills/check-model/) | Anthropic FSP | Financial model auditing |
+| [bank-reconciliation](plugins/indonesia-finance-accounting/skills/bank-reconciliation/) | Custom | Audit-ready bank-versus-internal settlement reconciliation |
 | [merger-model](plugins/indonesia-finance-accounting/skills/merger-model/) | Anthropic FSP | Merger & acquisition modeling |
 | [pitch-deck](plugins/indonesia-finance-accounting/skills/pitch-deck/) | Anthropic FSP | Investment banking pitch decks |
 | [deal-tracker](plugins/indonesia-finance-accounting/skills/deal-tracker/) | Anthropic FSP | Deal pipeline management |
@@ -385,7 +386,7 @@ indonesia-corporate-skills/
 │   ├── strategic-planning/SKILL.md
 │   ├── board-meeting-prep/SKILL.md
 │   └── ...
-│   ├── indonesia-finance-accounting/skills/                # 42 skills
+│   ├── indonesia-finance-accounting/skills/                # 43 skills
 │   ├── dcf-model/SKILL.md
 │   ├── 3-statements/SKILL.md
 │   └── ...
