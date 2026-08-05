@@ -1,0 +1,4 @@
+interface:
+  display_name: "Bank Reconciliation"
+  short_description: "Audit-ready FinOps and bank settlement reconciliation"
+  default_prompt: "Use $bank-reconciliation to create a date-specific reconciliation with deterministic matching, a QA manifest, and preserved native Excel pivots."
